@@ -26,8 +26,11 @@ body {
 }
 
 main {
-    display: inline-flex;
     flex: 1;
+    padding-bottom: 200px;
+}
+.inline {
+    display: inline-flex;
 }
 
 .welcome-msg {
@@ -58,7 +61,18 @@ footer h1 {
     margin-bottom: 16px;
 }
 
-.cat img:hover {
+.cat img {
     cursor: pointer;
-    transform: translateY(4px);
+    user-select: none;
+    -webkit-user-drag: none;
+    transition: transform 0.001s ease;
+}
+
+.cat img:active {
+    transform: translateY(4px) scale(0.97);
+}
+
+.draws-btn a{
+    display: inline-block;
+    background-color: #0c60d6;
 }
