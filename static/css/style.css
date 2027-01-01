@@ -85,6 +85,8 @@ footer h1 {
 }
 
 .draws-btn a{
+    font-weight: bolder;
+    font-size: 22px;
     text-decoration: none;
     padding: 20px;
     border-radius: 20px;
