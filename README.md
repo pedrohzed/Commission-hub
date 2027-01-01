@@ -1,6 +1,6 @@
-# My personal website
+# My brother's Commission Hub
 
-### **This is my personal website!**
+### **Commission Hub**
 
 HTML and Pure CSS Built as part of Hack Club's [PrizePool](https://prizepool.hackclub.com).
 This is a website for my young brother. He is an begginer artist and asked to me to build a website for his commissions, there is 2 of their current favorite draws and the "Orders" button that redirects to my brother's email.
@@ -47,6 +47,6 @@ Open index.html on your browser or Use Live server
 - **Fonts:** [Lexend](https://fonts.google.com/specimen/Lexend) and [Edu QLD Hand](https://fonts.google.com/specimen/Edu+QLD+Hand) via Google Fonts.
 
 - **Visual Assets:**
-  All assets were created by me, except for the background image, which is from Pixabay.
+  All assets were created by my brother, except for the background image, which is from Pixabay.
   
 - **AI Assistance:** Just for some questions but the entire code is mine.
