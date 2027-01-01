@@ -57,3 +57,8 @@ footer h1 {
     font-family: "Edu QLD Hand";
     margin-bottom: 16px;
 }
+
+.cat img:hover {
+    cursor: pointer;
+    transform: translateY(4px);
+}
