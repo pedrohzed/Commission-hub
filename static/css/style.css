@@ -15,14 +15,26 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     font-family: "Lexend";
-    min-height: 100vh;
+    min-height: 120vh;
 }
 
-.index-header {
+.header {
+    display: inline-flex;
+    align-items: center;
     background-color: #fff;
     border-bottom: 3px solid #000;
     font-family: "Edu QLD Hand";
     padding: 20px;
+}
+
+.orders {
+    margin-left: 20px;
+}
+
+.header a {
+    font-weight: bolder;
+    text-decoration: none;
+    color: inherit;
 }
 
 main {
@@ -72,7 +84,7 @@ footer h1 {
     cursor: pointer;
     user-select: none;
     -webkit-user-drag: none;
-    transition: transform 0.001s ease;
+    transition: transform 0.2s ease;
 }
 
 .cat img:active {
@@ -80,11 +92,12 @@ footer h1 {
 }
 
 .draws-btn {
-    margin-top: 40px;
+    margin-top: 20px;
     margin-left: 16px;
 }
 
 .draws-btn a{
+    display: inline-block;
     font-weight: bolder;
     font-size: 22px;
     text-decoration: none;
@@ -93,6 +106,34 @@ footer h1 {
     background-color: #0c60d6;
 }
 
+.draws-btn a:hover {
+    transform: translateY(-2px);
+    background-color: #004fbe;
+}
+
 .draws-btn a:visited {
     color: #fff;
+}
+
+.draws-main {
+    display: flex;
+    justify-content: center;
+}
+
+.draw1,
+.draw2 {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 30px;
+    width: fit-content;
+    gap: 50px;
+    margin: 20px;
+}
+
+.draw1 img,
+.draw2 img {
+    height: 360px;
 }
