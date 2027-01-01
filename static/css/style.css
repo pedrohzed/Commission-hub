@@ -26,11 +26,18 @@ body {
 }
 
 main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     flex: 1;
     padding-bottom: 200px;
 }
-.inline {
-    display: inline-flex;
+
+.left-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
 }
 
 .welcome-msg {
@@ -72,7 +79,18 @@ footer h1 {
     transform: translateY(4px) scale(0.97);
 }
 
+.draws-btn {
+    margin-top: 40px;
+    margin-left: 16px;
+}
+
 .draws-btn a{
-    display: inline-block;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 20px;
     background-color: #0c60d6;
+}
+
+.draws-btn a:visited {
+    color: #fff;
 }
