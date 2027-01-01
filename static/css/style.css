@@ -7,8 +7,15 @@
 }
 
 body {
+    display: flex;
+    flex-direction: column;
     background-color: #eae5e5;
+    background-image: url(/static/assets/lofibackground.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     font-family: "Lexend";
+    min-height: 100vh;
 }
 
 .index-header {
@@ -19,8 +26,8 @@ body {
 }
 
 main {
-    width: fit-content;
-    border-right: 3px solid #000;
+    display: inline-flex;
+    flex: 1;
 }
 
 .welcome-msg {
@@ -34,6 +41,19 @@ main {
 }
 
 .about-me {
+    font-weight: bolder;
     font-size: 24px;
     margin: 20px;
+    color: #fff;
+}
+
+footer {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: auto;
+}
+
+footer h1 {
+    font-family: "Edu QLD Hand";
+    margin-bottom: 16px;
 }
