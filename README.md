@@ -1,6 +1,6 @@
-# My personal website
+# My brother's Commission Hub
 
-### **This is my personal website!**
+### **Commission Hub**
 
 HTML and Pure CSS Built as part of Hack Club's [PrizePool](https://prizepool.hackclub.com).
 This is a website for my young brother. He is an begginer artist and asked to me to build a website for his commissions, there is 2 of their current favorite draws and the "Orders" button that redirects to my brother's email.
